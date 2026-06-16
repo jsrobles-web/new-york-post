@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+font-face {
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.hline{
+    font-family: "Unbounded";
+}
+.container {
+    background:rgb(202, 0, 0);
+    width: 100vw;
+    display: grid;
+    grid-template-columns: 2fr 7fr;
+  
+    font-size:2em ;
+      color:white;
+      text-shadow: -5px 0.5px black;
+      text-shadow: -5px 0.5px black;
+      text-shadow: -5px 1px black;
+       font-family: "Impact", Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    font-weight: bold;
+    text-transform: uppercase; 
+    letter-spacing: -0.3px;
+    font-style: italic;
+    align-items: flex-end;
+   
+    
+}
+.container2 {
+    background-color: black;
+    width: 100vw;
+    display: flex;
+    color:white;
+    justify-content: center;
+            font-weight: bold;
+    text-transform: uppercase; 
+    letter-spacing: -1px;
+    font-size: 0.8em;
+    height: 2vh;
+}
+.container3 {
+  
+    background-color: rgb(202, 0, 0);   
+    font-size: 0.8em;
+    text-transform: uppercase; 
+    letter-spacing: 0px;
+    color: white;
+     justify-self:end;
+}
+.line{
+    display: flex;
+    background-color: black;
+    justify-content: center;
+}
+#bord{ 
+    border: 1px solid white;
+    padding: 2px 4px;
+}
+.shadow {
+    padding: 1vh 0vw;
+    justify-self:center;
+}
+.box3 {
+    display: grid;
+    background-color: rgb(255, 255, 255);
+    width: 50vw;
+    justify-content: flex-end;
+}
